@@ -1,0 +1,1 @@
+This application meets minimum requirements and can do following:
